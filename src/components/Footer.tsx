@@ -109,7 +109,7 @@ export function Footer({ onNavigate }: FooterProps) {
 
           {/* Column 3: Phones & Hours */}
           <div>
-            <h3 className="text-sm font-semibold text-white mb-4">İletişim Numaraları</h3>
+            <h3 className="text-sm font-semibold text-white mb-4">İletişim Hattı</h3>
             <ul className="space-y-2.5 text-sm">
               {BUSINESS_INFO.phones.map((phone) => (
                 <li key={phone.display}>

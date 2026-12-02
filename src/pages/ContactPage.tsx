@@ -80,7 +80,7 @@ export function ContactPage() {
                   Telefon ve Hızlı Bağlantılar
                 </h2>
                 <p className="text-sm text-neutral-600 mt-1">
-                  Numaralara dokunarak doğrudan arama yapabilir veya WhatsApp sohbeti
+                  Numaraya dokunarak doğrudan arama yapabilir veya WhatsApp sohbeti
                   başlatabilirsiniz.
                 </p>
               </div>

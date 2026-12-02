@@ -87,8 +87,6 @@ export const BUSINESS_INFO = {
   ],
   phones: [
     { label: 'İstasyon Hattı', display: '0554 885 55 01', href: 'tel:+905548855501', whatsapp: '905548855501' },
-    { label: 'Yetkili Mobil 1', display: '0532 365 82 84', href: 'tel:+905323658284', whatsapp: '905323658284' },
-    { label: 'Yetkili Mobil 2', display: '0506 852 07 70', href: 'tel:+905068520770', whatsapp: '905068520770' },
   ],
   whatsappUrl:
     'https://wa.me/905548855501?text=Merhaba%2C%20%C3%96z%20Dyno%20Net%20Oto%20Ekspertiz%20hakk%C4%B1nda%20bilgi%20ve%20randevu%20almak%20istiyorum.',
@@ -332,7 +330,7 @@ export const FAQS: FaqItem[] = [
   {
     question: 'Fiyat bilgisi ve randevu nasıl alabilirim?',
     answer:
-      'Araç segmenti (binek, SUV, hafif ticari, 4x4) ve talep edilen test paketine göre en güncel bilgiyi doğrudan WhatsApp hattımızdan veya 0554 885 55 01 / 0532 365 82 84 numaralı telefonlarımızdan öğrenebilirsiniz.',
+      'Araç segmenti (binek, SUV, hafif ticari, 4x4) ve talep edilen test paketine göre en güncel bilgiyi doğrudan WhatsApp hattımızdan veya 0554 885 55 01 numaralı telefonumuzdan öğrenebilirsiniz.',
   },
   {
     question: 'TSE belgeniz mevcut mu ve raporlarınız geçerli mi?',
